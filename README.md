@@ -28,7 +28,7 @@
   - 임베디드 AI 소프트웨어, FreeRTOS, CAN/LIN 차량 통신 기초 학습
 
 ## 🌐 Language & Hobbies
-- **Languages:** Korean (Native), Japanese (Business Level, K-MOVE 과정 수료)
+- **Languages:** Korean (Native), Japanese (Business Level)
 - **Hobbies:** 축구, 요리
 
 ## 📊 GitHub Stats
