@@ -26,6 +26,7 @@
   - USART3·LINTTL3 연동 및 CAN Matrix/DBC 작업 참여
 
 ## 🎓 Education & Training
+- **동서대학교 인공지능응용학과[졸업]**
 - **K-MOVE 일본 IT 양성과정(9기)** — 750시간 수료
   - 일본어 실무 커뮤니케이션 및 IT 소프트웨어 개발 교육
 - **현대자동차 HINT 임베디드 AI(SW) 과정 수료** — 464시간
