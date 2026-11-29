@@ -1,5 +1,4 @@
 # Hello, I'm YEJUNPARK
-**안녕하세요. AI와 임베디드 소프트웨어를 연결하는 프로젝트를 만드는 박예준입니다.**
 
 ## 🛠️ Tech Stack
 
