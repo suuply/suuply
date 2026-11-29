@@ -20,6 +20,9 @@
   - 웹캠 이미지 분류 결과를 Arduino에 전달해 페트병·캔·유리병에 따라 LED와 서보 모터를 제어
 - **중고 물품 경매 플랫폼** ([Repository](https://github.com/suuply/Used-goods-auction-platform))
   - Flask 기반 웹 애플리케이션으로 경매 등록·입찰, 찜 목록, 메시지, 후기·신고, 관리자 화면 구현
+- **HINT CAN-LIN Gateway 차량 제어 프로젝트** *(진행 중)* ([Repository](https://github.com/suuply/freertos-can-lin-gateway))
+  - Door ECU(LIN Slave) 담당: NUCLEO-F446RE 기반 LIN 통신과 도어 Lock/Unlock 액추에이터 제어 개발
+  - USART3·LINTTL3 연동 및 CAN Matrix/DBC 작업 참여
 
 ## 🎓 Education & Training
 - **K-MOVE 일본 IT 양성과정(9기)** — 750시간 수료
