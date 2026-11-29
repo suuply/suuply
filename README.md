@@ -22,7 +22,7 @@
   - Flask 기반 웹 애플리케이션으로 경매 등록·입찰, 찜 목록, 메시지, 후기·신고, 관리자 화면 구현
   - **본인 역할:** Flask 기반 상품 등록 기능 개발 및 SQLite 데이터베이스 구조 설계
 - **HINT CAN-LIN Gateway 차량 제어 프로젝트** *(진행 중)* ([Repository](https://github.com/suuply/freertos-can-lin-gateway))
-  - Door ECU(LIN Slave) 담당: NUCLEO-F446RE 기반 LIN 통신과 도어 Lock/Unlock 액추에이터 제어 개발
+  - **본인 역할:** Door ECU(LIN Slave) 담당 / NUCLEO-F446RE 기반 LIN 통신과 도어 Lock/Unlock 액추에이터 제어 개발
   - USART3·LINTTL3 연동 및 CAN Matrix/DBC 작업 참여
 
 ## 🎓 Education & Training
